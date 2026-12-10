@@ -1,0 +1,15 @@
+{
+  "name": "offline-devtoolbox",
+  "version": "1.0.0",
+  "description": "完全オフライン・依存ゼロの単一HTML エンジニア向けツールボックス",
+  "private": true,
+  "license": "CC0-1.0",
+  "scripts": {
+    "build": "node build.js",
+    "test": "node --test test/unit/*.test.js",
+    "check": "node test/dist-check.js",
+    "e2e": "node --test test/e2e/*.test.js",
+    "all": "npm run build && npm test && npm run check && npm run e2e"
+  },
+  "engines": { "node": ">=18" }
+}

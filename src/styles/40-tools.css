@@ -1,0 +1,58 @@
+/* ===== ツール固有 ===== */
+.case-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 8px; }
+.case-item { display: grid; grid-template-columns: 1fr auto; grid-template-rows: auto auto; gap: 2px 8px; padding: 8px 12px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg2); align-items: center; }
+.case-label { font-size: 12px; color: var(--fg2); font-weight: 600; }
+.case-val { grid-column: 1; margin: 0; white-space: pre-wrap; word-break: break-all; }
+.case-item .btn-copy { grid-row: 1 / span 2; grid-column: 2; }
+
+.bitgrid { display: flex; flex-wrap: wrap; gap: 10px 14px; }
+.byte { display: flex; flex-direction: column; gap: 2px; }
+.byte-label { font-size: 10.5px; color: var(--fg3); text-align: center; }
+.byte-bits { display: grid; grid-template-columns: repeat(8, 26px); gap: 2px; }
+.bit { height: 30px; border: 1px solid var(--border); border-radius: 5px; background: var(--bg3); color: var(--fg3); font-family: var(--mono); cursor: pointer; padding: 0; }
+.bit.on { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); }
+
+.hl { white-space: pre-wrap; word-break: break-word; padding: 10px 12px; min-height: 60px; max-height: 360px; overflow: auto; }
+.hl mark { border-radius: 3px; padding: 0 1px; color: inherit; }
+.hl mark.m0 { background: var(--mark0); }
+.hl mark.m1 { background: var(--mark1); }
+.hl mark.empty { padding: 0; border-left: 2px solid var(--accent); }
+.gname { color: var(--accent); font-weight: 600; }
+.flags .check span { font-family: var(--mono); font-weight: 600; }
+
+.diff-stats { font-size: 13px; }
+.st-add { color: var(--ok); font-weight: 700; }
+.st-del { color: var(--err); font-weight: 700; }
+.st-mod { color: var(--warn); font-weight: 700; }
+.diff-view { border: 1px solid var(--border); border-radius: var(--radius); overflow: auto; max-height: 70vh; background: var(--bg2); }
+.diff { width: 100%; table-layout: fixed; font-size: 12.5px; }
+.diff td { padding: 1px 8px; vertical-align: top; white-space: pre-wrap; word-break: break-all; }
+.diff .ln { width: 50px; text-align: right; color: var(--fg3); user-select: none; background: var(--bg3); }
+.diff .sig { width: 22px; text-align: center; user-select: none; color: var(--fg3); }
+.diff td.del { background: var(--del-bg); }
+.diff td.ins { background: var(--add-bg); }
+.diff del { background: var(--del-strong); text-decoration: none; border-radius: 2px; }
+.diff ins { background: var(--add-strong); text-decoration: none; border-radius: 2px; }
+.diff tr.skip td { text-align: center; color: var(--fg3); background: var(--bg3); padding: 3px; }
+
+.jwt-color { word-break: break-all; padding: 10px 12px; border: 1px dashed var(--border); border-radius: var(--radius); font-size: 12.5px; }
+.jwt-color:empty { display: none; }
+.j-h { color: #e0457b; } .j-p { color: #7c4dff; } .j-s { color: #00a0b0; }
+[data-theme="dark"] .j-h { color: #ff7aa8; } [data-theme="dark"] .j-p { color: #b39dff; } [data-theme="dark"] .j-s { color: #4fd8e6; }
+
+.cron-desc { font-size: 18px; font-weight: 700; color: var(--accent); min-height: 27px; }
+.cron-fields { display: flex; gap: 6px; flex-wrap: wrap; }
+.cf { text-align: center; border: 1px solid var(--border); border-radius: 7px; background: var(--bg2); padding: 4px 10px; min-width: 56px; }
+.cf-v { font-weight: 700; }
+.cf-n { font-family: var(--font); font-size: 11px; color: var(--fg3); }
+.cron-list { margin: 0; padding-left: 28px; }
+.cron-list li { padding: 2px 0; }
+.presets .btn { border-style: dashed; }
+pre.help { margin: 0; white-space: pre-wrap; font-size: 12.5px; }
+
+.split-list pre { max-height: 260px; overflow: auto; background: var(--bg3); padding: 8px 12px; border-radius: 7px; }
+.meter { height: 8px; border-radius: 4px; background: var(--bg3); overflow: hidden; }
+.meter-bar { height: 100%; width: 0; background: var(--err); transition: width .2s; }
+.meter[data-level="mid"] .meter-bar { background: #e3a008; }
+.meter[data-level="strong"] .meter-bar { background: var(--ok); }
+.range { accent-color: var(--accent); width: 100%; }
